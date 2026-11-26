@@ -1,8 +1,8 @@
+# DoomShell
+
 ## IMPORTANT
-This repository has moved!
+This repository has forked! You can check the original version from [here](https://github.com/NeonityDev/XtremeShell)
 
-This project is now hosted on a self-hosted Forgejo instance.
+But keep in mind that the original project is now hosted on a self-hosted Forgejo instance.
 
-🚀 New home: [git.neonity.hu](https://git.neonity.hu/Neonity/XtremeShell)
-
-Please use the new repository for the latest updates and issues. This GitHub repository is no longer maintained.
+New home: [git.neonity.hu](https://git.neonity.hu/Neonity/XtremeShell)
