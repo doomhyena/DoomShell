@@ -2,8 +2,8 @@
 	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:av="http://schemas.microsoft.com/expression/blend/2008"
-	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="av" x:Class="XtremeShell.MainWindow"
-        Title="XtremeShell" Height="700" Width="1028" Background="#1e1e2e"
+ xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="av" x:Class="XtremeShell.MainWindow"
+        Title="DoomShell" Height="700" Width="1028" Background="#1e1e2e"
         FontFamily="pack://application:,,,/Fonts/#Poppins"
         ResizeMode="NoResize"
         WindowStyle="SingleBorderWindow">
@@ -304,7 +304,7 @@
          TextWrapping="Wrap"
          VerticalContentAlignment="Bottom"
          IsReadOnly="True"
-         Text="Welcome to XtremeShell!"
+         Text="Welcome to DoomShell!"
          Width="722"
          Height="118"
          BorderThickness="0"
@@ -313,7 +313,7 @@
                     <!-- Bottom card -->
                     <Border Background="#181825" Margin="232,382,10,10" CornerRadius="8" Grid.Column="1">
                         <StackPanel Orientation="Vertical" Margin="10">
-                            <Button x:Name="bmNeonity" Content="Neonity" Style="{StaticResource SecondaryButton}" Click="button_Click" Margin="0,0,0,10"/>
+                            <Button x:Name="bmNeonity" Content="Doomhyena" Style="{StaticResource SecondaryButton}" Click="button_Click" Margin="0,0,0,10"/>
                             <Button x:Name="bmRebootUefi" Content="Reboot to UEFI" Style="{StaticResource PrimaryButton}" Click="button_Click" Margin="0,0,0,10"/>
                             <Button x:Name="bmReboot" Content="Reboot" Style="{StaticResource PrimaryButton}" Click="button_Click" Margin="0,0,0,10"/>
                             <Button x:Name="bmExit" Content="Exit" Style="{StaticResource PrimaryButton}" Click="button_Click"/>
@@ -1283,7 +1283,7 @@
                                    Foreground="White"
                                    FontSize="22"
                                    FontWeight="Bold"/>
-                                    <TextBlock Text="Create a reusable XtremeShell configuration file, without applying changes to this system."
+                                    <TextBlock Text="Create a reusable DoomShell configuration file, without applying changes to this system."
                                    Foreground="#bac2de"
                                    FontSize="13"
                                    TextWrapping="Wrap"
@@ -1319,7 +1319,7 @@
                                    Foreground="White"
                                    FontSize="22"
                                    FontWeight="Bold"/>
-                                    <TextBlock Text="Review and apply a saved XtremeShell preset."
+                                    <TextBlock Text="Review and apply a saved DoomShell preset."
                                    Foreground="#bac2de"
                                    FontSize="13"
                                    TextWrapping="Wrap"

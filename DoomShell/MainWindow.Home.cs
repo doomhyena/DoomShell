@@ -64,7 +64,7 @@ namespace XtremeShell
                     }
 
                     _exitRequested = true;
-                    bmLog.Text = "Thanks for using XtremeShell!";
+                    bmLog.Text = "Thanks for using DoomShell!";
 
                     _ = Task.Run(async () =>
                     {
@@ -89,10 +89,10 @@ namespace XtremeShell
                     break;
 
                 case "bmNeonity":
-                    string yt = "https://www.youtube.com/@Neonity";
+                    string doomhyenaWebsite = "https://doomhyena.hu/";
                     Process.Start(new ProcessStartInfo
                     {
-                        FileName = yt,
+                        FileName = doomhyenaWebsite,
                         UseShellExecute = true
                     });
                     break;
@@ -383,7 +383,7 @@ write-host ""`nEdge will be completely uninstalled.""
 write-host ""`nALERT: You will NOT be able to reinstall Microsoft Edge after running this script!""
 $uconfirmation = Read-Host ""`nContinue? [Y/N]""
 if ($uconfirmation -ne ""Y"") { exit }
-$host.ui.RawUI.WindowTitle = 'XtremeShell Edge Uninstaller '
+$host.ui.RawUI.WindowTitle = 'DoomShell Edge Uninstaller '
 write-host ""`nStarting... Please wait!""
 ## targets
 $remove_win32 = @(""Microsoft Edge"",""Microsoft Edge Update""); $remove_appx = @(""MicrosoftEdge"")

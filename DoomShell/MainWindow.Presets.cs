@@ -40,8 +40,8 @@ namespace XtremeShell
 
             OpenFileDialog dialog = new OpenFileDialog
             {
-                Title = "Import XtremeShell Preset",
-                Filter = "XtremeShell preset (*.xspreset)|*.xspreset|JSON files (*.json)|*.json|All files (*.*)|*.*",
+                Title = "Import DoomShell Preset",
+                Filter = "DoomShell preset (*.xspreset)|*.xspreset|JSON files (*.json)|*.json|All files (*.*)|*.*",
                 DefaultExt = ".xspreset"
             };
 
@@ -67,7 +67,7 @@ namespace XtremeShell
                     MessageBox.Show(
                         this,
                         "This preset cannot be used." +
-                        ".\n\nOnly presets created with XtremeShell " + CurrentXtremeShellVersion + " can be imported.",
+                        ".\n\nOnly presets created with DoomShell " + CurrentXtremeShellVersion + " can be imported.",
                         "Version mismatch",
                         MessageBoxButton.OK,
                         MessageBoxImage.Error);
@@ -119,11 +119,11 @@ namespace XtremeShell
 
             SaveFileDialog dialog = new SaveFileDialog
             {
-                Title = "Save XtremeShell Preset",
-                Filter = "XtremeShell preset (*.xspreset)|*.xspreset",
+                Title = "Save DoomShell Preset",
+                Filter = "DoomShell preset (*.xspreset)|*.xspreset",
                 DefaultExt = ".xspreset",
                 AddExtension = true,
-                FileName = "XtremeShellPreset.xspreset"
+                FileName = "DoomShellPreset.xspreset"
             };
 
             if (dialog.ShowDialog(this) != true)
