@@ -158,16 +158,16 @@ namespace XtremeShell
             // Update button styling based on enabled state
             if (selectedCount > 0)
             {
-                RemoveButtonBorder.Background = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#8B2635"));
-                RemoveButtonBorder.BorderBrush = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#A53D4A"));
-                RemoveButton.Foreground = new System.Windows.Media.SolidColorBrush(System.Windows.Media.Colors.White);
+                RemoveButtonBorder.Background = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#cba6f7"));
+                RemoveButtonBorder.BorderBrush = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#b4befe"));
+                RemoveButton.Foreground = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#cdd6f4"));
                 RemoveButtonBorder.Opacity = 1.0;
             }
             else
             {
-                RemoveButtonBorder.Background = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#6A4A4A"));
-                RemoveButtonBorder.BorderBrush = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#7A5A5A"));
-                RemoveButton.Foreground = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#CCCCCC"));
+                RemoveButtonBorder.Background = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#313244"));
+                RemoveButtonBorder.BorderBrush = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#585b70"));
+                RemoveButton.Foreground = new System.Windows.Media.SolidColorBrush((System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#6c7086"));
                 RemoveButtonBorder.Opacity = 0.7;
             }
 

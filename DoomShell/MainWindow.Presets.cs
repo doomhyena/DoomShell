@@ -152,7 +152,7 @@ namespace XtremeShell
 
             PresetBuilderBarText.Text = "Preset discarded";
             PresetBuilderBar.Background = new SolidColorBrush(
-                (Color)ColorConverter.ConvertFromString("#D03545")
+                (Color)ColorConverter.ConvertFromString("#f38ba8")
             );
 
             PresetBuilderBar.IsHitTestVisible = false;
@@ -188,7 +188,7 @@ namespace XtremeShell
 
             PresetBuilderBarText.Text = "Preset Builder is active";
             PresetBuilderBar.Background = new SolidColorBrush(
-                (Color)ColorConverter.ConvertFromString("#8B2635")
+                (Color)ColorConverter.ConvertFromString("#cba6f7")
             );
 
             PresetBuilderBar.IsHitTestVisible = true;
@@ -202,7 +202,7 @@ namespace XtremeShell
         {
             PresetBuilderBarText.Text = "Exit Preset Builder";
             PresetBuilderBar.Background = new System.Windows.Media.SolidColorBrush(
-                (System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#D03545")
+                 (System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#f38ba8")
             );
             Task.Delay(1000);
         }
@@ -211,7 +211,7 @@ namespace XtremeShell
         {
             PresetBuilderBarText.Text = "Preset Builder is active";
             PresetBuilderBar.Background = new System.Windows.Media.SolidColorBrush(
-                (System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#8B2635")
+                 (System.Windows.Media.Color)System.Windows.Media.ColorConverter.ConvertFromString("#cba6f7")
             );
         }
 

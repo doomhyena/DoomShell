@@ -121,22 +121,22 @@ namespace XtremeShell
 
         public Brush StatusBrush => Status switch
         {
-            "Downloading" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#2E5F87")),
-            "Installing" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#7A5A20")),
-            "Installed" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#2D6B2D")),
-            "Failed" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#8B2635")),
-            "Skipped" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#5A3E4A")),
-            _ => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#4A2E3A"))
+            "Downloading" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#74c7ec")),
+            "Installing" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#f9e2af")),
+            "Installed" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#a6e3a1")),
+            "Failed" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#f38ba8")),
+            "Skipped" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#45475a")),
+            _ => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#313244"))
         };
 
         public Brush StatusBorderBrush => Status switch
         {
-            "Downloading" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#3C7DAF")),
-            "Installing" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#A77A2C")),
-            "Installed" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#4A8B4A")),
-            "Failed" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#A53D4A")),
-            "Skipped" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#6B4C57")),
-            _ => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#6B4C57"))
+            "Downloading" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#89dceb")),
+            "Installing" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#fab387")),
+            "Installed" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#94e2d5")),
+            "Failed" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#eba0ac")),
+            "Skipped" => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#6c7086")),
+            _ => new SolidColorBrush((Color)ColorConverter.ConvertFromString("#585b70"))
         };
 
         public event PropertyChangedEventHandler? PropertyChanged;

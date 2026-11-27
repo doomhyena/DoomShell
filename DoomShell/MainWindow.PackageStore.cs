@@ -421,7 +421,7 @@ namespace XtremeShell
             var originalText = InstallButton.Content.ToString();
             InstallButton.Content = "Installing...";
             InstallButton.IsEnabled = false;
-            InstallButtonBorder.Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#5A3E4A"));
+            InstallButtonBorder.Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#f9e2af"));
 
             var packagesToInstall = new List<PackageItem>(_selectedPackages);
 
@@ -463,7 +463,7 @@ namespace XtremeShell
 
             InstallButton.Content = originalText;
             InstallButton.IsEnabled = _selectedPackages.Count > 0;
-            InstallButtonBorder.Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#2D6B2D"));
+            InstallButtonBorder.Background = new SolidColorBrush((Color)ColorConverter.ConvertFromString("#a6e3a1"));
         }
 
 

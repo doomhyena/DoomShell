@@ -6,6 +6,67 @@
 
              StartupUri="MainWindow.xaml">
     <Application.Resources>
-         
+        <SolidColorBrush x:Key="RosewaterBrush" Color="#f5e0dc"/>
+        <SolidColorBrush x:Key="FlamingoBrush" Color="#f2cdcd"/>
+        <SolidColorBrush x:Key="PinkBrush" Color="#f5c2e7"/>
+        <SolidColorBrush x:Key="MauveBrush" Color="#cba6f7"/>
+        <SolidColorBrush x:Key="RedBrush" Color="#f38ba8"/>
+        <SolidColorBrush x:Key="MaroonBrush" Color="#eba0ac"/>
+        <SolidColorBrush x:Key="PeachBrush" Color="#fab387"/>
+        <SolidColorBrush x:Key="YellowBrush" Color="#f9e2af"/>
+        <SolidColorBrush x:Key="GreenBrush" Color="#a6e3a1"/>
+        <SolidColorBrush x:Key="TealBrush" Color="#94e2d5"/>
+        <SolidColorBrush x:Key="SkyBrush" Color="#89dceb"/>
+        <SolidColorBrush x:Key="SapphireBrush" Color="#74c7ec"/>
+        <SolidColorBrush x:Key="BlueBrush" Color="#89b4fa"/>
+        <SolidColorBrush x:Key="LavenderBrush" Color="#b4befe"/>
+
+        <SolidColorBrush x:Key="TextBrush" Color="#cdd6f4"/>
+        <SolidColorBrush x:Key="Subtext1Brush" Color="#bac2de"/>
+        <SolidColorBrush x:Key="Subtext0Brush" Color="#a6adc8"/>
+        <SolidColorBrush x:Key="Overlay2Brush" Color="#9399b2"/>
+        <SolidColorBrush x:Key="Overlay1Brush" Color="#7f849c"/>
+        <SolidColorBrush x:Key="Overlay0Brush" Color="#6c7086"/>
+        <SolidColorBrush x:Key="Surface2Brush" Color="#585b70"/>
+        <SolidColorBrush x:Key="Surface1Brush" Color="#45475a"/>
+        <SolidColorBrush x:Key="Surface0Brush" Color="#313244"/>
+        <SolidColorBrush x:Key="BaseBrush" Color="#1e1e2e"/>
+        <SolidColorBrush x:Key="MantleBrush" Color="#181825"/>
+        <SolidColorBrush x:Key="CrustBrush" Color="#11111b"/>
+
+        <Style TargetType="TextBlock">
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
+        </Style>
+        <Style TargetType="Label">
+            <Setter Property="Foreground" Value="{StaticResource Subtext1Brush}"/>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
+            <Setter Property="Background" Value="{StaticResource Surface0Brush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource Surface2Brush}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Padding" Value="8,6"/>
+        </Style>
+        <Style TargetType="ComboBox">
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
+            <Setter Property="Background" Value="{StaticResource Surface0Brush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource Surface2Brush}"/>
+            <Setter Property="BorderThickness" Value="1"/>
+        </Style>
+        <Style TargetType="ListView">
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
+            <Setter Property="Background" Value="{StaticResource MantleBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource Surface1Brush}"/>
+        </Style>
+        <Style TargetType="ListBoxItem">
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
+            <Setter Property="Padding" Value="6"/>
+        </Style>
+        <Style TargetType="CheckBox">
+            <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
+        </Style>
+        <Style TargetType="Separator">
+            <Setter Property="Background" Value="{StaticResource Surface1Brush}"/>
+        </Style>
     </Application.Resources>
 </Application>

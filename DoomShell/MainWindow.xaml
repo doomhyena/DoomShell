@@ -3,7 +3,7 @@
 	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
 	xmlns:av="http://schemas.microsoft.com/expression/blend/2008"
 	xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" mc:Ignorable="av" x:Class="XtremeShell.MainWindow"
-        Title="XtremeShell" Height="700" Width="1028" Background="#1f070f"
+        Title="XtremeShell" Height="700" Width="1028" Background="#1e1e2e"
         FontFamily="pack://application:,,,/Fonts/#Poppins"
         ResizeMode="NoResize"
         WindowStyle="SingleBorderWindow">
@@ -19,7 +19,7 @@
                         Margin="5"
                         Padding="12,6"
                         CornerRadius="5"
-                        Background="#36212a">
+                        Background="#45475a">
                             <ContentPresenter x:Name="ContentSite"
                                       VerticalAlignment="Center"
                                       HorizontalAlignment="Center"
@@ -30,8 +30,8 @@
                         <ControlTemplate.Triggers>
                             <!-- Selected -->
                             <Trigger Property="IsSelected" Value="True">
-                                <Setter TargetName="Border" Property="Background" Value="#B82A5A"/>
-                                <Setter Property="Foreground" Value="White"/>
+                                 <Setter TargetName="Border" Property="Background" Value="#cba6f7"/>
+                                 <Setter Property="Foreground" Value="#cdd6f4"/>
                             </Trigger>
                             <!-- Hover when NOT selected -->
                             <MultiTrigger>
@@ -39,7 +39,7 @@
                                     <Condition Property="IsMouseOver" Value="True"/>
                                     <Condition Property="IsSelected" Value="False"/>
                                 </MultiTrigger.Conditions>
-                                <Setter TargetName="Border" Property="Background" Value="#444459"/>
+                                <Setter TargetName="Border" Property="Background" Value="#585b70"/>
                                 <Setter Property="Foreground" Value="White"/>
                             </MultiTrigger>
                             <!-- Disabled -->
@@ -68,7 +68,7 @@
                                       Margin="0,0,0,4"/>
                             <!-- Rounded content area -->
                             <Border Grid.Row="1"
-                                    Background="#290914"
+                                    Background="#181825"
                                     CornerRadius="12"
                                     Padding="10">
                                 <ContentPresenter x:Name="PART_SelectedContentHost"
@@ -84,7 +84,7 @@
             <Setter Property="FontFamily" Value="pack://application:,,,/Fonts/#Poppins"/>
             <Setter Property="FontSize" Value="14"/>
             <Setter Property="Foreground" Value="White"/>
-            <Setter Property="Background" Value="#2A2A3B"/>
+            <Setter Property="Background" Value="#313244"/>
             <Setter Property="Padding" Value="10,6"/>
             <Setter Property="Margin" Value="5"/>
             <Setter Property="BorderThickness" Value="0"/>
@@ -103,17 +103,17 @@
                         <ControlTemplate.Triggers>
                             <!-- Hover -->
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter TargetName="border" Property="Background" Value="#B82A5A"/>
+                                <Setter TargetName="border" Property="Background" Value="#cba6f7"/>
                                 <Setter Property="Foreground" Value="White"/>
                             </Trigger>
                             <!-- Pressed -->
                             <Trigger Property="IsPressed" Value="True">
-                                <Setter TargetName="border" Property="Background" Value="#A0204F"/>
+                                <Setter TargetName="border" Property="Background" Value="#b4befe"/>
                             </Trigger>
                             <!-- Disabled -->
                             <Trigger Property="IsEnabled" Value="False">
-                                <Setter TargetName="border" Property="Background" Value="#444459"/>
-                                <Setter Property="Foreground" Value="#888888"/>
+                                <Setter TargetName="border" Property="Background" Value="#585b70"/>
+                                <Setter Property="Foreground" Value="#7f849c"/>
                                 <Setter Property="Opacity" Value="0.6"/>
                             </Trigger>
                         </ControlTemplate.Triggers>
@@ -126,7 +126,7 @@
         <TabControl 
             x:Name="RootTabs"
             Margin="20"
-                    Background="#290914"
+                    Background="#181825"
                     BorderThickness="0"
                     Padding="10">
             <TabItem Header="General" IsSelected="True">
@@ -136,8 +136,8 @@
                         <Setter Property="FontFamily" Value="pack://application:,,,/Fonts/#Poppins"/>
                         <Setter Property="FontSize" Value="16"/>
                         <Setter Property="Padding" Value="16,10"/>
-                        <Setter Property="Background" Value="#4A2E3A"/>
-                        <Setter Property="BorderBrush" Value="#6B4C57"/>
+                        <Setter Property="Background" Value="#45475a"/>
+                        <Setter Property="BorderBrush" Value="#6c7086"/>
                         <Setter Property="BorderThickness" Value="1"/>
                         <Setter Property="Cursor" Value="Hand"/>
                         <Setter Property="Template">
@@ -152,11 +152,11 @@
                                     </Border>
                                     <ControlTemplate.Triggers>
                                         <Trigger Property="IsMouseOver" Value="True">
-                                            <Setter TargetName="b" Property="Background" Value="#5A3E4A"/>
+                                            <Setter TargetName="b" Property="Background" Value="#585b70"/>
                                         </Trigger>
                                         <Trigger Property="IsEnabled" Value="False">
-                                            <Setter TargetName="b" Property="Background" Value="#444459"/>
-                                            <Setter Property="Foreground" Value="#888888"/>
+                                            <Setter TargetName="b" Property="Background" Value="#585b70"/>
+                                            <Setter Property="Foreground" Value="#7f849c"/>
                                             <Setter Property="Opacity" Value="0.6"/>
                                         </Trigger>
                                     </ControlTemplate.Triggers>
@@ -165,17 +165,17 @@
                         </Setter>
                     </Style>
                     <Style x:Key="PrimaryButton" TargetType="{x:Type Button}" BasedOn="{StaticResource SecondaryButton}">
-                        <Setter Property="Background" Value="#8B2635"/>
-                        <Setter Property="BorderBrush" Value="#A53D4A"/>
+                        <Setter Property="Background" Value="#cba6f7"/>
+                        <Setter Property="BorderBrush" Value="#b4befe"/>
                         <Setter Property="FontSize" Value="16"/>
                         <Style.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter Property="Background" Value="#9E3040"/>
+                                <Setter Property="Background" Value="#b4befe"/>
                             </Trigger>
                         </Style.Triggers>
                     </Style>
                 </TabItem.Resources>
-                <Grid Background="#290914" VerticalAlignment="Stretch" HorizontalAlignment="Stretch">
+                <Grid Background="#181825" VerticalAlignment="Stretch" HorizontalAlignment="Stretch">
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="503*"/>
                         <ColumnDefinition Width="447*"/>
@@ -193,8 +193,8 @@
                     <Button x:Name="DelTmpFls"          Content="Delete temporary files"         Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left" Margin="29,75,0,0" VerticalAlignment="Top" Width="400" Click="button_Click" Grid.Column="1"/>
                     <Button x:Name="ApplyUpdatePreset"  Content="Enable custom Windows Update presets" Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left" Margin="119,106,0,0" VerticalAlignment="Top" Width="400" Click="button_Click" Grid.ColumnSpan="2"/>
                     <Button x:Name="RepairChoco"       Content="Repair/Update Chocolatey"        Style="{StaticResource SecondaryButton}" HorizontalAlignment="Left" Margin="29,106,0,0" VerticalAlignment="Top" Width="400" Click="button_Click" Grid.Column="1"/>
-                    <Border Background="#3D1A29"
-        BorderBrush="#4A2E3A"
+                    <Border Background="#181825"
+        BorderBrush="#45475a"
         BorderThickness="1"
         CornerRadius="8"
         Margin="13,157,18,211" Grid.ColumnSpan="2">
@@ -209,8 +209,8 @@
                                         <ControlTemplate TargetType="CheckBox">
                                             <StackPanel Orientation="Horizontal">
                                                 <Border x:Name="Border" 
-                            Background="#1A0A0F" 
-                            BorderBrush="#6B4C57" 
+                            Background="#11111b" 
+                            BorderBrush="#6c7086" 
                             BorderThickness="2" 
                             CornerRadius="4" 
                             Width="18" 
@@ -219,13 +219,13 @@
                                                     <Grid>
                                                         <Path x:Name="CheckMark" 
                                   Data="M2,6 L6,10 L14,2" 
-                                  Stroke="#FF6B4C57" 
+                                  Stroke="#6c7086" 
                                   StrokeThickness="2" 
                                   Visibility="Collapsed"
                                   StrokeLineJoin="Round"/>
                                                         <TextBlock x:Name="IndeterminateMark"
            Text="-"
-           Foreground="#FF8B6F7F"
+           Foreground="#9399b2"
            FontWeight="Bold"
            FontSize="16"
            HorizontalAlignment="Center"
@@ -240,22 +240,22 @@
                                                 <!-- Checked -->
                                                 <Trigger Property="IsChecked" Value="True">
                                                     <Setter TargetName="CheckMark" Property="Visibility" Value="Visible"/>
-                                                    <Setter TargetName="Border" Property="Background" Value="#FF8B6F7F"/>
+                                                                                 <Setter TargetName="Border" Property="Background" Value="#9399b2"/>
                                                     <Setter TargetName="IndeterminateMark" Property="Visibility" Value="Collapsed"/>
                                                 </Trigger>
                                                 <!-- Indeterminate -->
                                                 <Trigger Property="IsChecked" Value="{x:Null}">
                                                     <Setter TargetName="IndeterminateMark" Property="Visibility" Value="Visible"/>
-                                                    <Setter TargetName="Border" Property="Background" Value="#1A0A0F"/>
+                                                    <Setter TargetName="Border" Property="Background" Value="#11111b"/>
                                                     <Setter TargetName="CheckMark" Property="Visibility" Value="Collapsed"/>
                                                 </Trigger>
                                                 <!-- Hover -->
                                                 <Trigger Property="IsMouseOver" Value="True">
-                                                    <Setter TargetName="Border" Property="BorderBrush" Value="#FF8B6F7F"/>
+                                                                                 <Setter TargetName="Border" Property="BorderBrush" Value="#9399b2"/>
                                                 </Trigger>
                                                 <!-- Pressed -->
                                                 <Trigger Property="IsPressed" Value="True">
-                                                    <Setter TargetName="Border" Property="Background" Value="#FF5A4A57"/>
+                                                    <Setter TargetName="Border" Property="Background" Value="#585b70"/>
                                                 </Trigger>
                                             </ControlTemplate.Triggers>
                                         </ControlTemplate>
@@ -311,7 +311,7 @@
          Background="Transparent"
          Foreground="White"/>
                     <!-- Bottom card -->
-                    <Border Background="#3D1A29" Margin="232,382,10,10" CornerRadius="8" Grid.Column="1">
+                    <Border Background="#181825" Margin="232,382,10,10" CornerRadius="8" Grid.Column="1">
                         <StackPanel Orientation="Vertical" Margin="10">
                             <Button x:Name="bmNeonity" Content="Neonity" Style="{StaticResource SecondaryButton}" Click="button_Click" Margin="0,0,0,10"/>
                             <Button x:Name="bmRebootUefi" Content="Reboot to UEFI" Style="{StaticResource PrimaryButton}" Click="button_Click" Margin="0,0,0,10"/>
@@ -325,14 +325,14 @@
                 </Grid>
             </TabItem>
             <TabItem Header="Remove Apps">
-                <Grid Background="#290914" VerticalAlignment="Stretch" HorizontalAlignment="Stretch">
+                <Grid Background="#181825">
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto"/>
                         <RowDefinition Height="*"/>
                         <RowDefinition Height="Auto"/>
                     </Grid.RowDefinitions>
                     <!-- Header -->
-                    <Border Grid.Row="0" Background="#3D1A29" Margin="10,10,10,5" CornerRadius="8">
+                    <Border Grid.Row="0" Background="#181825" Margin="10,10,10,5" CornerRadius="8">
                         <Grid Margin="15,10">
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="*"/>
@@ -347,13 +347,13 @@
                                 <TextBlock x:Name="PackageCountText" 
                               Text="(Loading...)" 
                               FontSize="14" 
-                              Foreground="#B0B0B0" 
+                                                   Foreground="#a6adc8" 
                               VerticalAlignment="Center" 
                               Margin="10,0,0,0"/>
                             </StackPanel>
                             <Border Grid.Column="1" 
-                       Background="#2A1219" 
-                       BorderBrush="#4A2E3A" 
+                       Background="#181825" 
+                       BorderBrush="#45475a" 
                        BorderThickness="1" 
                        CornerRadius="6" 
                        MinWidth="200"
@@ -363,7 +363,7 @@
                                 Background="Transparent" 
                                 Foreground="White" 
                                 CaretBrush="White"
-                                SelectionBrush="#FF8B6F7F"
+                                SelectionBrush="#9399b2"
                                 SelectionTextBrush="White"
                                 BorderThickness="0" 
                                 Padding="8,6" 
@@ -386,7 +386,7 @@
                                     </TextBox>
                                     <TextBlock x:Name="SearchPlaceholder" 
                                   Text="Search" 
-                                  Foreground="#8B6F7F" 
+                                               Foreground="#9399b2" 
                                   FontSize="14" 
                                   VerticalAlignment="Center" 
                                   Margin="8,0" 
@@ -396,7 +396,7 @@
                         </Grid>
                     </Border>
                     <!-- Package List -->
-                    <Border Grid.Row="1" Background="#1A0A0F" Margin="10,5,10,5" CornerRadius="8" BorderBrush="#4A2E3A" BorderThickness="1">
+                    <Border Grid.Row="1" Background="#11111b" Margin="10,5,10,5" CornerRadius="8" BorderBrush="#45475a" BorderThickness="1">
                         <Grid>
                             <ListView x:Name="PackageList" 
                          Background="Transparent" 
@@ -415,7 +415,7 @@
                                         <Setter Property="Template">
                                             <Setter.Value>
                                                 <ControlTemplate TargetType="{x:Type ScrollBar}">
-                                                    <Border Background="#2A1219" CornerRadius="6" Margin="2">
+                                    <Border Background="#181825" CornerRadius="6" Margin="2">
                                                         <Track x:Name="PART_Track" IsDirectionReversed="True" Focusable="False">
                                                             <Track.Thumb>
                                                                 <Thumb>
@@ -424,14 +424,14 @@
                                                                             <Setter Property="Template">
                                                                                 <Setter.Value>
                                                                                     <ControlTemplate TargetType="{x:Type Thumb}">
-                                                                                        <Border Background="#6B4C57" 
+                                                                        <Border Background="#6c7086" 
                                                                                    CornerRadius="6" 
                                                                                    Margin="1">
                                                                                             <Border.Style>
                                                                                                 <Style TargetType="{x:Type Border}">
                                                                                                     <Style.Triggers>
                                                                                                         <Trigger Property="IsMouseOver" Value="True">
-                                                                                                            <Setter Property="Background" Value="#8B6F7F"/>
+                                                                                                             <Setter Property="Background" Value="#9399b2"/>
                                                                                                         </Trigger>
                                                                                                     </Style.Triggers>
                                                                                                 </Style>
@@ -492,16 +492,16 @@
                                 </ListView.ItemContainerStyle>
                                 <ListView.ItemTemplate>
                                     <DataTemplate>
-                                        <Border Background="#2A1219" 
+                            <Border Background="#181825"
                                    Margin="0,2" 
                                    CornerRadius="6" 
-                                   BorderBrush="#4A2E3A" 
+                                   BorderBrush="#45475a" 
                                    BorderThickness="1">
                                             <Border.Style>
                                                 <Style TargetType="{x:Type Border}">
                                                     <Style.Triggers>
                                                         <Trigger Property="IsMouseOver" Value="True">
-                                                            <Setter Property="Background" Value="#3D1F2A"/>
+                                                            <Setter Property="Background" Value="#313244"/>
                                                         </Trigger>
                                                     </Style.Triggers>
                                                 </Style>
@@ -523,15 +523,15 @@
                                                                 <Setter.Value>
                                                                     <ControlTemplate TargetType="{x:Type CheckBox}">
                                                                         <Border x:Name="Border" 
-                                                                   Background="#1A0A0F" 
-                                                                   BorderBrush="#6B4C57" 
+                                                                   Background="#11111b" 
+                                                                   BorderBrush="#6c7086" 
                                                                    BorderThickness="2" 
                                                                    CornerRadius="4" 
                                                                    Width="18" 
                                                                    Height="18">
                                                                             <Path x:Name="CheckMark" 
                                                                      Data="M2,6 L6,10 L14,2" 
-                                                                     Stroke="#FF6B4C57" 
+                                                                     Stroke="#6c7086" 
                                                                      StrokeThickness="2" 
                                                                      Visibility="Collapsed"
                                                                      StrokeLineJoin="Round"
@@ -541,10 +541,10 @@
                                                                         <ControlTemplate.Triggers>
                                                                             <Trigger Property="IsChecked" Value="True">
                                                                                 <Setter TargetName="CheckMark" Property="Visibility" Value="Visible"/>
-                                                                                <Setter TargetName="Border" Property="Background" Value="#FF8B6F7F"/>
+                                                                                <Setter TargetName="Border" Property="Background" Value="#9399b2"/>
                                                                             </Trigger>
                                                                             <Trigger Property="IsMouseOver" Value="True">
-                                                                                <Setter TargetName="Border" Property="BorderBrush" Value="#FF8B6F7F"/>
+                                                                                <Setter TargetName="Border" Property="BorderBrush" Value="#9399b2"/>
                                                                             </Trigger>
                                                                         </ControlTemplate.Triggers>
                                                                     </ControlTemplate>
@@ -561,14 +561,14 @@
                                                   TextTrimming="CharacterEllipsis"/>
                                                     <TextBlock Text="{Binding Publisher}" 
                                                   FontSize="11" 
-                                                  Foreground="#B0B0B0" 
+                                                  Foreground="#a6adc8" 
                                                   TextTrimming="CharacterEllipsis"
                                                   Margin="0,2,0,0"/>
                                                 </StackPanel>
                                                 <TextBlock Grid.Column="2" 
                                               Text="{Binding Version}" 
                                               FontSize="11" 
-                                              Foreground="#8B6F7F" 
+                                              Foreground="#9399b2" 
                                               VerticalAlignment="Center"
                                               Margin="8,0,0,0"/>
                                             </Grid>
@@ -578,7 +578,7 @@
                             </ListView>
                             <!-- Loading indicator -->
                             <Border x:Name="LoadingPanel" 
-                       Background="#AA1A0A0F" 
+                        Background="#11111b" 
                        Visibility="Visible">
                                 <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
                                     <TextBlock Text="⌛" FontSize="32" HorizontalAlignment="Center" Margin="0,0,0,10"/>
@@ -591,7 +591,7 @@
                         </Grid>
                     </Border>
                     <!-- Control Panel -->
-                    <Border Grid.Row="3" Background="#3D1A29" Margin="10,5,10,10" CornerRadius="8">
+                    <Border Grid.Row="3" Background="#181825" Margin="10,5,10,10" CornerRadius="8">
                         <Grid Margin="15,10">
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="*"/>
@@ -613,8 +613,8 @@
                                                     <ControlTemplate TargetType="{x:Type CheckBox}">
                                                         <StackPanel Orientation="Horizontal">
                                                             <Border x:Name="Border" 
-                                                       Background="#1A0A0F" 
-                                                       BorderBrush="#6B4C57" 
+                                                        Background="#11111b" 
+                                                        BorderBrush="#6c7086" 
                                                        BorderThickness="2" 
                                                        CornerRadius="4" 
                                                        Width="18" 
@@ -624,14 +624,14 @@
                                                                     <!-- Check mark for checked state -->
                                                                     <Path x:Name="CheckMark" 
                                                              Data="M2,6 L6,10 L14,2" 
-                                                             Stroke="#FF6B4C57" 
+                                                             Stroke="#6c7086" 
                                                              StrokeThickness="2" 
                                                              Visibility="Collapsed"
                                                              StrokeLineJoin="Round"/>
                                                                     <!-- Dash for indeterminate state -->
                                                                     <TextBlock x:Name="IndeterminateMark"
            Text="-"
-           Foreground="#FF8B6F7F"
+           Foreground="#9399b2"
            FontWeight="Bold"
            FontSize="10"
            HorizontalAlignment="Center"
@@ -645,17 +645,17 @@
                                                         <ControlTemplate.Triggers>
                                                             <Trigger Property="IsChecked" Value="True">
                                                                 <Setter TargetName="CheckMark" Property="Visibility" Value="Visible"/>
-                                                                <Setter TargetName="Border" Property="Background" Value="#FF8B6F7F"/>
+                                                    <Setter TargetName="Border" Property="Background" Value="#9399b2"/>
                                                             </Trigger>
                                                             <Trigger Property="IsChecked" Value="{x:Null}">
                                                                 <Setter TargetName="IndeterminateMark" Property="Visibility" Value="Visible"/>
-                                                                <Setter TargetName="Border" Property="Background" Value="#FF6B4C57"/>
+                                                    <Setter TargetName="Border" Property="Background" Value="#6c7086"/>
                                                             </Trigger>
                                                             <Trigger Property="IsMouseOver" Value="True">
-                                                                <Setter TargetName="Border" Property="BorderBrush" Value="#FF8B6F7F"/>
+                                                    <Setter TargetName="Border" Property="BorderBrush" Value="#9399b2"/>
                                                             </Trigger>
                                                             <Trigger Property="IsPressed" Value="True">
-                                                                <Setter TargetName="Border" Property="Background" Value="#FF5A4A57"/>
+                                                    <Setter TargetName="Border" Property="Background" Value="#585b70"/>
                                                             </Trigger>
                                                         </ControlTemplate.Triggers>
                                                     </ControlTemplate>
@@ -666,13 +666,13 @@
                                 </CheckBox>
                                 <TextBlock x:Name="SelectedCountText" 
                               Text="0 selected" 
-                              Foreground="#B0B0B0" 
+                              Foreground="#a6adc8" 
                               VerticalAlignment="Center" 
                               Margin="15,0,0,0"/>
                             </StackPanel>
                             <Border Grid.Column="1" 
-                       Background="#4A2E3A" 
-                       BorderBrush="#6B4C57" 
+                        Background="#45475a"
+                        BorderBrush="#6c7086"
                        BorderThickness="1" 
                        CornerRadius="4"
                        MinWidth="90"
@@ -691,7 +691,7 @@
                                                         <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
                                                         <ControlTemplate.Triggers>
                                                             <Trigger Property="IsMouseOver" Value="True">
-                                                                <Setter Property="Background" Value="#5A3E4A"/>
+                                                                <Setter Property="Background" Value="#585b70"/>
                                                             </Trigger>
                                                         </ControlTemplate.Triggers>
                                                     </ControlTemplate>
@@ -703,8 +703,8 @@
                             </Border>
                             <Border Grid.Column="2" 
                        x:Name="RemoveButtonBorder"
-                       Background="#8B2635" 
-                       BorderBrush="#A53D4A" 
+            Background="#cba6f7"
+            BorderBrush="#b4befe"
                        BorderThickness="1" 
                        CornerRadius="4">
                                 <Button x:Name="RemoveButton"
@@ -735,7 +735,7 @@
             </TabItem>
 
             <TabItem x:Name="PackageStoreTab" Header="App Library" IsEnabled="False">
-                <Grid Background="#290914" VerticalAlignment="Stretch" HorizontalAlignment="Stretch">
+                <Grid Background="#181825" VerticalAlignment="Stretch" HorizontalAlignment="Stretch">
                     <Grid.RowDefinitions>
                         <RowDefinition Height="Auto"/>
                         <RowDefinition Height="*"/>
@@ -743,7 +743,7 @@
                         <RowDefinition Height="Auto"/>
                     </Grid.RowDefinitions>
                     <!-- Header -->
-                    <Border Grid.Row="0" Background="#3D1A29" Margin="10,10,10,5" CornerRadius="8">
+                    <Border Grid.Row="0" Background="#181825" Margin="10,10,10,5" CornerRadius="8">
                         <Grid Margin="15,10">
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="*"/>
@@ -758,13 +758,13 @@
                                 <TextBlock x:Name="InstallPackageCountText" 
                   Text=" recommended apps"
                   FontSize="14" 
-                  Foreground="#B0B0B0" 
+                                                   Foreground="#a6adc8"
                   VerticalAlignment="Center" 
                   Margin="10,0,0,0"/>
                             </StackPanel>
                             <Border Grid.Column="1" 
-           Background="#2A1219" 
-           BorderBrush="#4A2E3A" 
+                            Background="#181825"
+                            BorderBrush="#45475a"
            BorderThickness="1" 
            CornerRadius="6" 
            MinWidth="250"
@@ -774,7 +774,7 @@
                     Background="Transparent" 
                     Foreground="White" 
                     CaretBrush="White"
-                    SelectionBrush="#FF8B6F7F"
+                    SelectionBrush="#9399b2"
                     SelectionTextBrush="White"
                     BorderThickness="0" 
                     Padding="8,6" 
@@ -797,7 +797,7 @@
                                     </TextBox>
                                     <TextBlock x:Name="InstallSearchPlaceholder" 
                       Text="Search packages"
-                      Foreground="#8B6F7F" 
+                                           Foreground="#9399b2"
                       FontSize="14" 
                       VerticalAlignment="Center" 
                       Margin="8,0" 
@@ -808,8 +808,8 @@
                     </Border>
                     <Border x:Name="InstallQueuePanel"
                             Grid.Row="2"
-                            Background="#241018"
-                            BorderBrush="#4A2E3A"
+            Background="#181825"
+                            BorderBrush="#45475a"
                             BorderThickness="1"
                             Margin="10,5,10,5"
                             CornerRadius="8"
@@ -833,8 +833,8 @@
                                     </ItemsControl.ItemsPanel>
                                     <ItemsControl.ItemTemplate>
                                         <DataTemplate>
-                                            <Border Background="#2A1219"
-                                                    BorderBrush="#4A2E3A"
+                                         <Border Background="#181825"
+                                                 BorderBrush="#45475a"
                                                     BorderThickness="1"
                                                     CornerRadius="6"
                                                     Padding="8,6"
@@ -873,7 +873,7 @@
                         </Grid>
                     </Border>
                     <!-- Package List -->
-                    <Border Grid.Row="1" Background="#1A0A0F" Margin="10,5,10,5" CornerRadius="8" BorderBrush="#4A2E3A" BorderThickness="1">
+                     <Border Grid.Row="1" Background="#11111b" Margin="10,5,10,5" CornerRadius="8" BorderBrush="#45475a" BorderThickness="1">
                         <Grid>
                             <ListView x:Name="InstallPackageList" 
              Background="Transparent" 
@@ -892,7 +892,7 @@
                                         <Setter Property="Template">
                                             <Setter.Value>
                                                 <ControlTemplate TargetType="{x:Type ScrollBar}">
-                                                    <Border Background="#2A1219" CornerRadius="6" Margin="2">
+                                                     <Border Background="#181825" CornerRadius="6" Margin="2">
                                                         <Track x:Name="PART_Track" IsDirectionReversed="True" Focusable="False">
                                                             <Track.Thumb>
                                                                 <Thumb>
@@ -901,14 +901,14 @@
                                                                             <Setter Property="Template">
                                                                                 <Setter.Value>
                                                                                     <ControlTemplate TargetType="{x:Type Thumb}">
-                                                                                        <Border Background="#6B4C57" 
+                                                                                         <Border Background="#6c7086" 
                                                                        CornerRadius="6" 
                                                                        Margin="1">
                                                                                             <Border.Style>
                                                                                                 <Style TargetType="{x:Type Border}">
                                                                                                     <Style.Triggers>
                                                                                                         <Trigger Property="IsMouseOver" Value="True">
-                                                                                                            <Setter Property="Background" Value="#8B6F7F"/>
+                                                                                                             <Setter Property="Background" Value="#9399b2"/>
                                                                                                         </Trigger>
                                                                                                     </Style.Triggers>
                                                                                                 </Style>
@@ -982,7 +982,7 @@
                                                 <TextBlock Grid.Column="1"
                                                            Text="{Binding CountText}"
                                                            FontSize="12"
-                                                           Foreground="#8B6F7F"
+                                                   Foreground="#9399b2" 
                                                            VerticalAlignment="Center"/>
                                             </Grid>
                                             <ItemsControl ItemsSource="{Binding Packages}">
@@ -1003,16 +1003,16 @@
                                                                 Cursor="Hand">
                                                             <Border.Style>
                                                                 <Style TargetType="{x:Type Border}">
-                                                                    <Setter Property="Background" Value="#241018"/>
-                                                                    <Setter Property="BorderBrush" Value="#4A2E3A"/>
+                                                                     <Setter Property="Background" Value="#181825"/>
+                                                                     <Setter Property="BorderBrush" Value="#45475a"/>
                                                                     <Style.Triggers>
                                                                         <Trigger Property="IsMouseOver" Value="True">
-                                                                            <Setter Property="Background" Value="#321622"/>
-                                                                            <Setter Property="BorderBrush" Value="#8B6F7F"/>
+                                                                             <Setter Property="Background" Value="#313244"/>
+                                                                             <Setter Property="BorderBrush" Value="#9399b2"/>
                                                                         </Trigger>
                                                                         <DataTrigger Binding="{Binding IsSelected}" Value="True">
-                                                                            <Setter Property="Background" Value="#4A1E30"/>
-                                                                            <Setter Property="BorderBrush" Value="#B82A5A"/>
+                                                                             <Setter Property="Background" Value="#45475a"/>
+                                                                             <Setter Property="BorderBrush" Value="#cba6f7"/>
                                                                         </DataTrigger>
                                                                     </Style.Triggers>
                                                                 </Style>
@@ -1030,8 +1030,8 @@
                                                                     </Grid.ColumnDefinitions>
                                                                     <Border Width="38"
                                                                             Height="38"
-                                                                            Background="#2A1219"
-                                                                            BorderBrush="#4A2E3A"
+                                                                             Background="#181825"
+                                                                             BorderBrush="#45475a"
                                                                             BorderThickness="1"
                                                                             CornerRadius="8"
                                                                             HorizontalAlignment="Left">
@@ -1042,7 +1042,7 @@
                                                                                    Margin="6"/>
                                                                             <TextBlock Text="📦"
                                                                                        Visibility="{Binding IconFallbackVisibility}"
-                                                                                       Foreground="#D9B9C7"
+                                                                                        Foreground="#f5c2e7"
                                                                                        FontSize="20"
                                                                                        FontWeight="Bold"
                                                                                        HorizontalAlignment="Center"
@@ -1057,7 +1057,7 @@
                                                                                    TextTrimming="CharacterEllipsis"/>
                                                                         <TextBlock Text="{Binding Title}"
                                                                                    FontSize="12"
-                                                                                   Foreground="#8B6F7F"
+                                                                                    Foreground="#9399b2"
                                                                                    Margin="0,2,0,0"
                                                                                    TextTrimming="CharacterEllipsis"/>
                                                                     </StackPanel>
@@ -1065,12 +1065,12 @@
                                                                 <TextBlock Grid.Row="1"
                                                                            Text="{Binding Version}"
                                                                            FontSize="12"
-                                                                           Foreground="#D9B9C7"
+                                                                            Foreground="#bac2de"
                                                                            Margin="0,10,0,0"
                                                                            TextTrimming="CharacterEllipsis"/>
                                                                 <WrapPanel Grid.Row="2" Margin="0,8,0,0">
-                                                                    <Border Background="#2D6B2D"
-                                                                            BorderBrush="#4A8B4A"
+                                                                    <Border Background="#a6e3a1"
+                                                                            BorderBrush="#94e2d5"
                                                                             BorderThickness="1"
                                                                             CornerRadius="4"
                                                                             Padding="6,2"
@@ -1078,8 +1078,8 @@
                                                                             Visibility="{Binding InstalledBadgeVisibility}">
                                                                         <TextBlock Text="Installed" Foreground="White" FontSize="11"/>
                                                                     </Border>
-                                                                    <Border Background="#5A2438"
-                                                                            BorderBrush="#B82A5A"
+                                                                    <Border Background="#45475a"
+                                                                            BorderBrush="#cba6f7"
                                                                             BorderThickness="1"
                                                                             CornerRadius="4"
                                                                             Padding="6,2"
@@ -1087,8 +1087,8 @@
                                                                             Visibility="Collapsed">
                                                                         <TextBlock Text="Selected" Foreground="White" FontSize="11"/>
                                                                     </Border>
-                                                                    <Border Background="#7A5A20"
-                                                                            BorderBrush="#A77A2C"
+                                                                    <Border Background="#f9e2af"
+                                                                            BorderBrush="#fab387"
                                                                             BorderThickness="1"
                                                                             CornerRadius="4"
                                                                             Padding="6,2"
@@ -1107,7 +1107,7 @@
                             </ListView>
                             <!-- Loading indicator -->
                             <Border x:Name="InstallLoadingPanel" 
-           Background="#AA1A0A0F" 
+            Background="#11111b" 
            Visibility="Collapsed">
                                 <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
                                     <TextBlock Text="⌛" FontSize="32" HorizontalAlignment="Center" Margin="0,0,0,10"/>
@@ -1126,7 +1126,7 @@
                                     <TextBlock Text="📦" FontSize="48" HorizontalAlignment="Center" Margin="0,0,0,15"/>
                                     <TextBlock Text="No packages found"
                       FontSize="18" 
-                      Foreground="#B0B0B0" 
+                                                   Foreground="#a6adc8" 
                       HorizontalAlignment="Center"
                       Margin="0,0,0,5"/>
                                 </StackPanel>
@@ -1134,7 +1134,7 @@
                         </Grid>
                     </Border>
                     <!-- Control Panel -->
-                    <Border Grid.Row="3" Background="#3D1A29" Margin="10,5,10,10" CornerRadius="8">
+                    <Border Grid.Row="3" Background="#181825" Margin="10,5,10,10" CornerRadius="8">
                         <Grid Margin="15,10">
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="*"/>
@@ -1145,12 +1145,12 @@
 
                                 <TextBlock x:Name="InstallSelectedCountText" 
                   Text="0 selected" 
-                  Foreground="#B0B0B0" 
+                   Foreground="#a6adc8" 
                   />
                             </StackPanel>
                             <Border Grid.Column="1" 
-           Background="#4A2E3A" 
-           BorderBrush="#6B4C57" 
+            Background="#45475a" 
+            BorderBrush="#6c7086" 
            BorderThickness="1" 
            CornerRadius="4"
            MinWidth="90"
@@ -1169,7 +1169,7 @@
                                                         <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
                                                         <ControlTemplate.Triggers>
                                                             <Trigger Property="IsMouseOver" Value="True">
-                                                                <Setter Property="Background" Value="#5A3E4A"/>
+                                                                 <Setter Property="Background" Value="#585b70"/>
                                                             </Trigger>
                                                         </ControlTemplate.Triggers>
                                                     </ControlTemplate>
@@ -1181,8 +1181,8 @@
                             </Border>
                             <Border Grid.Column="2" 
            x:Name="InstallButtonBorder"
-           Background="#2D6B2D" 
-           BorderBrush="#4A8B4A" 
+            Background="#a6e3a1" 
+            BorderBrush="#94e2d5" 
            BorderThickness="1" 
            CornerRadius="4">
                                 <Button x:Name="InstallButton"
@@ -1205,10 +1205,10 @@
                                             </Setter>
                                             <Style.Triggers>
                                                 <Trigger Property="IsMouseOver" Value="True">
-                                                    <Setter Property="Background" Value="#3D7A3D"/>
+                                                     <Setter Property="Background" Value="#94e2d5"/>
                                                 </Trigger>
                                                 <Trigger Property="IsEnabled" Value="False">
-                                                    <Setter Property="Foreground" Value="#6B6B6B"/>
+                                                     <Setter Property="Foreground" Value="#6c7086"/>
                                                 </Trigger>
                                             </Style.Triggers>
                                         </Style>
@@ -1225,8 +1225,8 @@
                         <Setter Property="FontFamily" Value="pack://application:,,,/Fonts/#Poppins"/>
                         <Setter Property="FontSize" Value="17"/>
                         <Setter Property="Foreground" Value="White"/>
-                        <Setter Property="Background" Value="#8B2635"/>
-                        <Setter Property="BorderBrush" Value="#A53D4A"/>
+                        <Setter Property="Background" Value="#cba6f7"/>
+                        <Setter Property="BorderBrush" Value="#b4befe"/>
                         <Setter Property="BorderThickness" Value="1"/>
                         <Setter Property="Padding" Value="18,11"/>
                         <Setter Property="Cursor" Value="Hand"/>
@@ -1242,11 +1242,11 @@
                                     </Border>
                                     <ControlTemplate.Triggers>
                                         <Trigger Property="IsMouseOver" Value="True">
-                                            <Setter TargetName="ButtonBorder" Property="Background" Value="#9E3040"/>
-                                            <Setter TargetName="ButtonBorder" Property="BorderBrush" Value="#FF8B6F7F"/>
+                                             <Setter TargetName="ButtonBorder" Property="Background" Value="#b4befe"/>
+                                             <Setter TargetName="ButtonBorder" Property="BorderBrush" Value="#9399b2"/>
                                         </Trigger>
                                         <Trigger Property="IsPressed" Value="True">
-                                            <Setter TargetName="ButtonBorder" Property="Background" Value="#B82A5A"/>
+                                             <Setter TargetName="ButtonBorder" Property="Background" Value="#cba6f7"/>
                                         </Trigger>
                                     </ControlTemplate.Triggers>
                                 </ControlTemplate>
@@ -1254,15 +1254,15 @@
                         </Setter>
                     </Style>
                 </TabItem.Resources>
-                <Grid Background="#290914">
+                <Grid Background="#181825">
                     <UniformGrid Columns="2"
                      Rows="1"
                      Width="720"
                      Height="275"
                      HorizontalAlignment="Center"
                      VerticalAlignment="Center">
-                        <Border Background="#3D1A29"
-                    BorderBrush="#4A2E3A"
+                        <Border Background="#181825"
+                                BorderBrush="#45475a"
                     BorderThickness="1"
                     CornerRadius="8"
                     Padding="24"
@@ -1274,7 +1274,7 @@
                                     <RowDefinition Height="Auto"/>
                                 </Grid.RowDefinitions>
                                 <TextBlock Text="+"
-                               Foreground="#FF8B6F7F"
+            Foreground="#9399b2"
                                FontSize="34"
                                HorizontalAlignment="Left"
                                />
@@ -1284,7 +1284,7 @@
                                    FontSize="22"
                                    FontWeight="Bold"/>
                                     <TextBlock Text="Create a reusable XtremeShell configuration file, without applying changes to this system."
-                                   Foreground="#D9B9C7"
+                                   Foreground="#bac2de"
                                    FontSize="13"
                                    TextWrapping="Wrap"
                                    Margin="0,8,0,0"/>
@@ -1297,8 +1297,8 @@
                             </Grid>
                         </Border>
 
-                        <Border Background="#3D1A29"
-                    BorderBrush="#4A2E3A"
+                        <Border Background="#181825"
+                                BorderBrush="#45475a"
                     BorderThickness="1"
                     CornerRadius="8"
                     Padding="24"
@@ -1310,7 +1310,7 @@
                                     <RowDefinition Height="Auto"/>
                                 </Grid.RowDefinitions>
                                 <TextBlock Text="⬇"
-                               Foreground="#FF8B6F7F"
+                               Foreground="#9399b2"
                                FontSize="34"
                                HorizontalAlignment="Left"
                                />
@@ -1320,7 +1320,7 @@
                                    FontSize="22"
                                    FontWeight="Bold"/>
                                     <TextBlock Text="Review and apply a saved XtremeShell preset."
-                                   Foreground="#D9B9C7"
+                                   Foreground="#bac2de"
                                    FontSize="13"
                                    TextWrapping="Wrap"
                                    Margin="0,8,0,0"/>
@@ -1337,15 +1337,15 @@
             </TabItem>
         </TabControl>
         <Border x:Name="PresetBuilderFrame"
-                BorderBrush="#D03545"
+                BorderBrush="#f38ba8"
                 BorderThickness="4"
                 Visibility="Collapsed"
                 IsHitTestVisible="True"
                 Panel.ZIndex="10"/>
         <Border x:Name="PresetBuilderBar"
         Width="210"
-        Background="#8B2635"
-        BorderBrush="#D03545"
+        Background="#cba6f7"
+        BorderBrush="#f38ba8"
         BorderThickness="1"
         CornerRadius="0,0,8,8"
         Padding="18,6"
